@@ -1,0 +1,14 @@
+assemble:
+  - from: dist
+    into: static
+ai-experience-studio-phase4-sdk-v040:
+  name: AI Experience Studio (Generic Agent SDK v0.4.0)
+  type: customElement
+  htmlElementName: ai-experience-studio-phase4-sdk-v040
+  instanceable: false
+  portletCategoryName: category.client-extensions
+  urls:
+    - ai-experience-studio-phase4-sdk-v040.js
+  cssURLs:
+    - ai-experience-studio-phase4-sdk-v040.css
+  useESM: true
